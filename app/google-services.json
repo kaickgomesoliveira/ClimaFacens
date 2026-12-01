@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "405857542889",
+    "project_id": "climagpsfacens",
+    "storage_bucket": "climagpsfacens.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:405857542889:android:83ad08af518ff3ad008678",
+        "android_client_info": {
+          "package_name": "com.exemplo.climafacens"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIUi_pvmvjltIF2ldwPj1kslKpzywaf_w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
